@@ -6,7 +6,7 @@ interface User {
   id: string
   username: string
   name: string
-  email: string
+  email?: string
   role: string
   createdAt: string
   _count: { files: number }
